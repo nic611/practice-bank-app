@@ -1,0 +1,73 @@
+{
+  "name": "practice-bank-app",
+  "version": "1.0.0",
+  "description": "Practice bank frontend app with intentionally old patterns for migration exercises",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "webpack serve --mode development --open",
+    "build": "webpack --mode production",
+    "test": "NODE_ENV=test jest --verbose",
+    "test:watch": "NODE_ENV=test jest --watch",
+    "coverage": "NODE_ENV=test jest --coverage",
+    "lint": "eslint src/"
+  },
+  "dependencies": {
+    "core-js": "^3.26.0",
+    "prop-types": "^15.8.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "7.2.9",
+    "react-router-dom": "5.3.4",
+    "redux": "4.2.1",
+    "redux-thunk": "2.4.2",
+    "regenerator-runtime": "^0.13.11"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.20.0",
+    "@babel/preset-env": "^7.20.0",
+    "@babel/preset-react": "^7.18.0",
+    "@testing-library/jest-dom": "^5.17.0",
+    "@testing-library/react": "^14.3.1",
+    "@testing-library/user-event": "^14.6.1",
+    "babel-loader": "^8.3.0",
+    "css-loader": "^6.11.0",
+    "eslint": "^7.32.0",
+    "eslint-plugin-react": "^7.31.0",
+    "html-webpack-plugin": "^5.6.6",
+    "jest": "^27.5.1",
+    "mini-css-extract-plugin": "^2.10.0",
+    "style-loader": "^3.3.4",
+    "webpack": "^5.105.3",
+    "webpack-cli": "^4.10.0",
+    "webpack-dev-server": "^4.11.1"
+  },
+  "browserslist": [
+    ">0.2%",
+    "not dead",
+    "ie 11"
+  ],
+  "jest": {
+    "collectCoverageFrom": [
+      "src/**/*.{js,jsx}",
+      "!src/index.js",
+      "!src/polyfills.js",
+      "!src/setupTests.js",
+      "!src/__mocks__/**"
+    ],
+    "coverageThreshold": {
+      "global": {
+        "branches": 75,
+        "functions": 75,
+        "lines": 75,
+        "statements": 75
+      }
+    },
+    "moduleNameMapper": {
+      "\\.(css|less)$": "<rootDir>/src/__mocks__/styleMock.js"
+    },
+    "setupFiles": [
+      "./src/setupTests.js"
+    ],
+    "testEnvironment": "jsdom"
+  }
+}
