@@ -8,21 +8,21 @@ Feature: User Login
 
   Scenario: Successful login with valid credentials
     When I enter "admin" as username
-    And I enter "password123" as password
+    And I enter "Password123" as password
     And I click the "Sign In" button
     Then I should be redirected to the dashboard
     And I should see a welcome message
 
   Scenario: Failed login with wrong password
     When I enter "admin" as username
-    And I enter "wrongpassword" as password
+    And I enter "Wrongpass123" as password
     And I click the "Sign In" button
     Then I should see an error message "Invalid username or password"
     And I should remain on the login page
 
   Scenario: Failed login with empty username
     When I enter "" as username
-    And I enter "password123" as password
+    And I enter "Password123" as password
     And I click the "Sign In" button
     Then I should see a validation error "Username is required"
     And the form should not be submitted
@@ -50,7 +50,7 @@ Feature: User Login
 
   Scenario: Loading state during authentication
     When I enter "admin" as username
-    And I enter "password123" as password
+    And I enter "Password123" as password
     And I click the "Sign In" button
     Then the "Sign In" button should show loading state
     And the "Sign In" button should be disabled

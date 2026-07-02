@@ -140,7 +140,7 @@ describe("LoginForm", function () {
     var usernameInput = screen.getByLabelText(/username/i);
     fireEvent.focus(usernameInput);
     fireEvent.blur(usernameInput);
-    // Blur 设置了 touched 但不触发验证 → 不应该有任何 error 出现
-    expect(screen.queryAllByRole("alert")).toHaveLength(0);
+    // Blur 触发字段级验证（BDD spec: Form validation on blur）
+    expect(screen.getByText("Username is required")).toBeInTheDocument();
   });
 });

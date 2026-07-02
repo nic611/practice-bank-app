@@ -28,7 +28,14 @@ class LoginForm extends Component {
 
   handleBlur(_value, name) {
     this.setState(function (prev) {
-      return { touched: Object.assign({}, prev.touched, { [name]: true }) };
+      var result = validateForm({
+        username: prev.username,
+        password: prev.password,
+      });
+      return {
+        touched: Object.assign({}, prev.touched, { [name]: true }),
+        errors: Object.assign({}, prev.errors, { [name]: result.errors[name] }),
+      };
     });
   }
 
