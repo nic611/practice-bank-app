@@ -1,6 +1,6 @@
 # Practice Bank App
 
-A React migration lab: a deliberately legacy banking frontend, incrementally modernised exercise by exercise. Started from React 16 / Webpack 4 / Enzyme; now running React 18 / Webpack 5 / React Testing Library with all 67 tests passing.
+A React migration lab: a deliberately legacy banking frontend, incrementally modernised exercise by exercise. Started from React 16 / Webpack 4 / Enzyme; now running React 18 / Webpack 5 / React Testing Library with all 74 tests passing.
 
 ## Migration Progress
 
@@ -9,7 +9,7 @@ A React migration lab: a deliberately legacy banking frontend, incrementally mod
 | 1 | Webpack 4 → 5 (filesystem cache, devServer.static) | ✅ Done — 5.105.x |
 | 2 | React 16 → 18 (createRoot, StrictMode, lifecycle cleanup) | ✅ Done — 18.3.1 |
 | 3 | Enzyme → React Testing Library | ✅ Done — 6 suites / 67 tests green |
-| 4 | BDD step definitions (Cucumber) for 3 Gherkin features | ⏳ Pending |
+| 4 | BDD step definitions (jest-cucumber) for 3 Gherkin features | 🔨 login.feature bound — 7 scenarios green |
 | 5 | Class components → Hooks | ⏳ In progress |
 
 ## Quick Start
